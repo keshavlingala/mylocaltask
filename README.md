@@ -1,4 +1,9 @@
-# TaskApp
+# Angular Kanban Board
+
+A drag-and-drop Kanban board built with Angular 17 and the Angular CDK. Tasks are saved in the browser's local storage, so there is no backend.
+
+- **Live demo:** https://mylocaltask.web.app
+- **Write-up:** https://keshav.codes/mylocaltask/
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.3.
 
